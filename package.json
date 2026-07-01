@@ -1,0 +1,8 @@
+{
+  "name": "mmm-arabiclearn",
+  "version": "1.0.0",
+  "description": "Passive Arabic vocabulary display for MagicMirror²",
+  "main": "MMM-ArabicLearn.js",
+  "license": "MIT",
+  "dependencies": {}
+}

@@ -1,0 +1,179 @@
+/* MMM-ArabicLearn — passive word display */
+
+.MMM-ArabicLearn {
+  --al-accent: #40bfff;
+}
+
+.al-loading {
+  font-size: 0.85em;
+  color: rgba(255,255,255,0.4);
+  text-align: center;
+  padding: 12px 0;
+  direction: rtl;
+}
+
+/* ── Grid ──────────────────────────────────────────────── */
+.al-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--al-cpr, 2), 1fr);
+  gap: 8px;
+}
+
+/* ── Card ──────────────────────────────────────────────── */
+.al-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  text-align: center;
+}
+
+/* ── Elements ──────────────────────────────────────────── */
+.al-emoji {
+  font-size: var(--al-emoji-size, 1.8em);
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.al-arabic {
+  font-size: var(--al-arabic-size, 1.3em);
+  font-weight: 700;
+  direction: rtl;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.al-translit {
+  font-size: var(--al-translit-size, 0.6em);
+  color: rgba(255,255,255,0.4);
+}
+
+.al-english {
+  font-size: var(--al-english-size, 0.7em);
+  color: var(--al-accent);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* English shown as primary text (en-to-ar mode) */
+.al-arabic-alt {
+  font-size: var(--al-arabic-size, 1.3em);
+  font-weight: 700;
+  color: var(--al-accent);
+  line-height: 1.3;
+}
+
+.al-label {
+  font-size: 0.65em;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 2px;
+}
+
+/* ── Alphabet reference ────────────────────────────────── */
+.al-alphabet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  direction: rtl;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Fixed grid when alphabetPerRow is set */
+.al-alphabet-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--al-alpha-per-row, 7), 1fr);
+}
+
+.al-alpha-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 7px;
+  padding: 5px 7px;
+  min-width: 32px;
+}
+
+.al-alpha-letter {
+  font-size: var(--al-alpha-letter, 1.1em);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.al-alpha-translit {
+  font-size: var(--al-alpha-translit, 0.48em);
+  color: rgba(255,255,255,0.45);
+  line-height: 1;
+}
+
+/* ── Alphabet forms mode ───────────────────────────────── */
+.al-alpha-card-forms {
+  min-width: 44px;
+  gap: 3px;
+}
+
+.al-alpha-forms {
+  display: flex;
+  gap: 4px;
+  direction: rtl;
+}
+
+.al-alpha-form {
+  font-size: var(--al-alpha-letter, 1.1em);
+  color: rgba(255,255,255,0.45);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Colored alphabet — letter and translit use accent */
+.al-alpha-card[style*="--al-alpha-accent"] .al-alpha-letter {
+  color: var(--al-alpha-accent);
+}
+
+/* Colored word cards — arabic text stays white, english uses accent */
+.al-card[style*="--al-word-accent"] .al-arabic {
+  color: #fff;
+}
+
+/* ── Progress bar ──────────────────────────────────────── */
+.al-progress-container {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.al-progress-track {
+  width: 100%;
+  height: 3px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.al-progress-bar {
+  height: 3px;
+  background: linear-gradient(90deg, var(--al-accent), color-mix(in srgb, var(--al-accent) 60%, white));
+  border-radius: 2px;
+  transition: width 10s linear;
+  box-shadow: 0 0 6px var(--al-accent);
+  max-width: 100%;
+}
+
+.al-progress-label {
+  font-size: 0.52em;
+  color: rgba(255,255,255,0.3);
+  text-align: right;
+  letter-spacing: 0.03em;
+}

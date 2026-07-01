@@ -1,0 +1,358 @@
+# MMM-ArabicLearn content database
+# Format: arabic|translit|english|emoji|theme|difficulty
+# difficulty: 1=easy, 2=medium, 3=hard
+# Lines starting with # are ignored
+
+# ── Animals (حيوانات) ──────────────────────────────────────────────────────
+قِطَّة|qiṭṭa|Cat|🐱|animals|1
+كَلْب|kalb|Dog|🐶|animals|1
+أَسَد|asad|Lion|🦁|animals|1
+فِيل|fīl|Elephant|🐘|animals|1
+حِصَان|ḥiṣān|Horse|🐴|animals|1
+بَقَرَة|baqara|Cow|🐄|animals|1
+دَجَاجَة|dajāja|Chicken|🐔|animals|1
+سَمَكَة|samaka|Fish|🐟|animals|1
+طَائِر|ṭāʾir|Bird|🐦|animals|1
+أَرْنَب|arnab|Rabbit|🐰|animals|1
+نَمِر|namir|Tiger|🐯|animals|2
+قِرْد|qird|Monkey|🐵|animals|2
+دُبّ|dubb|Bear|🐻|animals|1
+ذِئْب|dhiʾb|Wolf|🐺|animals|2
+ثَعْلَب|thaʿlab|Fox|🦊|animals|2
+أَرْنَبَة|arnaba|Hare|🐇|animals|2
+بَطَّة|baṭṭa|Duck|🦆|animals|1
+بُومَة|būma|Owl|🦉|animals|2
+ثُعْبَان|thuʿbān|Snake|🐍|animals|2
+تِمْسَاح|timsāḥ|Crocodile|🐊|animals|2
+فَرَاشَة|farāsha|Butterfly|🦋|animals|2
+نَحْلَة|naḥla|Bee|🐝|animals|2
+عَنْكَبُوت|ʿankabūt|Spider|🕷|animals|3
+زَرَافَة|zarāfa|Giraffe|🦒|animals|2
+حِمَار|ḥimār|Donkey|🫏|animals|2
+خَرُوف|kharūf|Sheep|🐑|animals|2
+مَاعِز|māʿiz|Goat|🐐|animals|2
+خِنْزِير|khinzīr|Pig|🐷|animals|2
+فَأْر|faʾr|Mouse|🐭|animals|2
+قُنْفُذ|qunfudh|Hedgehog|🦔|animals|3
+دَلْفِين|dalfīn|Dolphin|🐬|animals|2
+حُوت|ḥūt|Whale|🐋|animals|2
+سُلَحْفَاة|sulḥafāh|Turtle|🐢|animals|3
+ضِفْدَع|ḍifḍaʿ|Frog|🐸|animals|2
+غَزَال|ghazāl|Deer/Gazelle|🦌|animals|3
+بَعُوضَة|baʿūḍa|Mosquito|🦟|animals|3
+نَمْلَة|namla|Ant|🐜|animals|2
+جَمَل|jamal|Camel|🐪|animals|2
+وَرَل|waral|Monitor Lizard|🦎|animals|3
+طَاوُوس|ṭāwūs|Peacock|🦚|animals|3
+
+# ── Colors (ألوان) ────────────────────────────────────────────────────────
+أَحْمَر|aḥmar|Red|🔴|colors|1
+أَزْرَق|azraq|Blue|🔵|colors|1
+أَخْضَر|akhḍar|Green|🟢|colors|1
+أَصْفَر|aṣfar|Yellow|🟡|colors|1
+أَبْيَض|abyaḍ|White|⬜|colors|1
+أَسْوَد|aswad|Black|⬛|colors|1
+بُرْتُقَالِي|burtuqālī|Orange|🟠|colors|2
+بَنَفْسَجِي|banafsajī|Purple|🟣|colors|2
+وَرْدِي|wardī|Pink|🩷|colors|2
+بُنِّي|bunnī|Brown|🟤|colors|2
+رَمَادِي|ramādī|Grey|🩶|colors|2
+سَمَاوِي|samāwī|Sky Blue|🩵|colors|3
+ذَهَبِي|dhahabī|Golden|🟨|colors|3
+فِضِّي|fiḍḍī|Silver|⬜|colors|3
+زَيْتُونِي|zaytūnī|Olive Green|🫒|colors|3
+قِرْمِزِي|qirmizī|Crimson|🔴|colors|3
+كَحْلِي|kaḥlī|Navy Blue|🔵|colors|3
+تُرْكُوَازِي|turkuwāzī|Turquoise|🩵|colors|3
+
+# ── Numbers (أرقام) ───────────────────────────────────────────────────────
+صِفْر|ṣifr|Zero|0️⃣|numbers|1
+وَاحِد|wāḥid|One|1️⃣|numbers|1
+اثْنَان|ithnān|Two|2️⃣|numbers|1
+ثَلَاثَة|thalātha|Three|3️⃣|numbers|1
+أَرْبَعَة|arbaʿa|Four|4️⃣|numbers|1
+خَمْسَة|khamsa|Five|5️⃣|numbers|1
+سِتَّة|sitta|Six|6️⃣|numbers|1
+سَبْعَة|sabʿa|Seven|7️⃣|numbers|1
+ثَمَانِيَة|thamāniya|Eight|8️⃣|numbers|1
+تِسْعَة|tisʿa|Nine|9️⃣|numbers|1
+عَشَرَة|ʿashara|Ten|🔟|numbers|1
+أَحَد عَشَر|aḥad ʿashar|Eleven|1️⃣1️⃣|numbers|2
+اثْنَا عَشَر|ithnā ʿashar|Twelve|1️⃣2️⃣|numbers|2
+عِشْرُون|ʿishrūn|Twenty|🔢|numbers|2
+ثَلَاثُون|thalāthūn|Thirty|🔢|numbers|2
+أَرْبَعُون|arbaʿūn|Forty|🔢|numbers|2
+خَمْسُون|khamsūn|Fifty|🔢|numbers|2
+مِئَة|miʾa|Hundred|💯|numbers|2
+أَلْف|alf|Thousand|🔢|numbers|3
+نِصْف|niṣf|Half|½|numbers|2
+رُبْع|rubʿ|Quarter|¼|numbers|3
+أَوَّل|awwal|First|🥇|numbers|2
+ثَانِي|thānī|Second|🥈|numbers|2
+ثَالِث|thālith|Third|🥉|numbers|2
+
+# ── Family (عائلة) ────────────────────────────────────────────────────────
+أُمِّي|ummī|My Mum|👩|family|1
+أَبِي|abī|My Dad|👨|family|1
+أَخ|akh|Brother|👦|family|1
+أُخْت|ukht|Sister|👧|family|1
+جَدَّة|jadda|Grandma|👵|family|1
+جَدّ|jadd|Grandpa|👴|family|1
+عَمّ|ʿamm|Uncle (dad's)|🧔|family|2
+عَمَّة|ʿamma|Aunt (dad's)|👩|family|2
+خَال|khāl|Uncle (mum's)|🧔|family|2
+خَالَة|khāla|Aunt (mum's)|👩|family|2
+اِبْن|ibn|Son|👦|family|2
+بِنْت|bint|Daughter|👧|family|2
+زَوْج|zawj|Husband|👨|family|3
+زَوْجَة|zawja|Wife|👩|family|3
+اِبْن عَمّ|ibn ʿamm|Male Cousin|🧑|family|3
+بِنْت عَمّ|bint ʿamm|Female Cousin|🧑|family|3
+أُسْرَة|usra|Family|👨‍👩‍👧‍👦|family|2
+طِفْل|ṭifl|Child|🧒|family|2
+رَضِيع|raḍīʿ|Baby|👶|family|2
+تَوْأَم|tawʾam|Twin|👯|family|3
+
+# ── Body (جسم) ────────────────────────────────────────────────────────────
+رَأْس|raʾs|Head|🗣|body|1
+عَيْن|ʿayn|Eye|👁|body|1
+أُذُن|udhun|Ear|👂|body|1
+أَنْف|anf|Nose|👃|body|1
+فَم|fam|Mouth|👄|body|1
+يَد|yad|Hand|✋|body|1
+رِجْل|rijl|Leg/Foot|🦵|body|1
+قَلْب|qalb|Heart|❤️|body|1
+أَصَابِع|aṣābiʿ|Fingers|🖐|body|2
+شَعْر|shaʿr|Hair|💇|body|1
+وَجْه|wajh|Face|😊|body|1
+ظَهْر|ẓahr|Back|🧍|body|2
+بَطْن|baṭn|Stomach|🫃|body|2
+رَقَبَة|raqaba|Neck|🧣|body|2
+كَتِف|katif|Shoulder|🤷|body|2
+رُكْبَة|rukba|Knee|🦵|body|2
+لِسَان|lisān|Tongue|👅|body|2
+أَسْنَان|asnān|Teeth|🦷|body|2
+عَظْم|ʿaẓm|Bone|🦴|body|3
+دِمَاغ|dimāgh|Brain|🧠|body|3
+
+# ── Food (طعام) ───────────────────────────────────────────────────────────
+تُفَّاحَة|tuffāḥa|Apple|🍎|food|1
+مَوْزَة|mawza|Banana|🍌|food|1
+خُبْز|khubz|Bread|🍞|food|1
+مَاء|māʾ|Water|💧|food|1
+حَلِيب|ḥalīb|Milk|🥛|food|1
+بَيْض|bayḍ|Egg|🥚|food|1
+أَرُزّ|aruzz|Rice|🍚|food|1
+تَمْر|tamr|Dates|🌴|food|1
+عَسَل|ʿasal|Honey|🍯|food|2
+زَيْتُون|zaytūn|Olive|🫒|food|2
+جُبْن|jubn|Cheese|🧀|food|2
+لَحْم|laḥm|Meat|🥩|food|2
+دَجَاج|dajāj|Chicken (food)|🍗|food|1
+سَمَك|samak|Fish (food)|🐠|food|1
+خُضَار|khuḍār|Vegetables|🥦|food|2
+فَاكِهَة|fākiha|Fruit|🍓|food|2
+بُرْتُقَال|burtuqāl|Orange (fruit)|🍊|food|2
+عِنَب|ʿinab|Grapes|🍇|food|2
+طَمَاطِم|ṭamāṭim|Tomato|🍅|food|2
+بَطَاطِس|baṭāṭis|Potato|🥔|food|2
+بَصَل|baṣal|Onion|🧅|food|2
+ثَوْم|thawm|Garlic|🧄|food|2
+شَاي|shāy|Tea|🍵|food|1
+قَهْوَة|qahwa|Coffee|☕|food|2
+عَصِير|ʿaṣīr|Juice|🧃|food|2
+حَلَوَى|ḥalwā|Sweets/Candy|🍬|food|2
+كَعْكَة|kaʿka|Cake|🎂|food|2
+بِيتْزَا|bītzā|Pizza|🍕|food|1
+شُورْبَة|shūrba|Soup|🍲|food|2
+مَعْكَرُونَة|maʿkarūna|Pasta|🍝|food|2
+
+# ── Home (بيت) ────────────────────────────────────────────────────────────
+بَيْت|bayt|House|🏠|home|1
+غُرْفَة|ghurfa|Room|🛏|home|1
+مَطْبَخ|maṭbakh|Kitchen|🍳|home|2
+حَمَّام|ḥammām|Bathroom|🚿|home|2
+صَالَة|ṣāla|Living Room|🛋|home|2
+بَاب|bāb|Door|🚪|home|1
+نَافِذَة|nāfidha|Window|🪟|home|2
+كُرْسِي|kursī|Chair|🪑|home|1
+طَاوِلَة|ṭāwila|Table|🪑|home|1
+سَرِير|sarīr|Bed|🛏|home|1
+ثَلَّاجَة|thallāja|Fridge|🧊|home|2
+مَوْقِد|mawqid|Stove|🍳|home|3
+مِصْبَاح|miṣbāḥ|Lamp|💡|home|2
+مِفْتَاح|miftāḥ|Key|🔑|home|2
+سَجَّادَة|sajjāda|Carpet/Rug|🪄|home|3
+سِتَارَة|sitāra|Curtain|🪟|home|3
+تِلِفِزْيُون|tilifizyūn|Television|📺|home|2
+هَاتِف|hātif|Phone|📱|home|2
+حَاسُوب|ḥāsūb|Computer|💻|home|2
+مِرْآة|mirʾāh|Mirror|🪞|home|2
+
+# ── Nature (طبيعة) ────────────────────────────────────────────────────────
+شَمْس|shams|Sun|☀️|nature|1
+قَمَر|qamar|Moon|🌙|nature|1
+نَجْمَة|najma|Star|⭐|nature|1
+بُحَيْرَة|buḥayra|Lake|🏞️|nature|2
+نَار|nār|Fire|🔥|nature|1
+شَجَرَة|shajara|Tree|🌳|nature|1
+زَهْرَة|zahra|Flower|🌸|nature|1
+عُشْب|ʿushb|Grass|🌿|nature|2
+بَحْر|baḥr|Sea|🌊|nature|1
+نَهْر|nahr|River|🏞|nature|2
+جَبَل|jabal|Mountain|⛰|nature|2
+صَحْرَاء|ṣaḥrāʾ|Desert|🏜|nature|2
+سَمَاء|samāʾ|Sky|🌤|nature|1
+سَحَابَة|saḥāba|Cloud|☁️|nature|2
+مَطَر|maṭar|Rain|🌧|nature|1
+ثَلْج|thalj|Snow|❄️|nature|2
+رِيح|rīḥ|Wind|💨|nature|2
+أَرْض|arḍ|Earth/Ground|🌍|nature|1
+حَجَر|ḥajar|Stone/Rock|🪨|nature|2
+رَمْل|raml|Sand|🏖|nature|2
+غَابَة|ghāba|Forest|🌲|nature|2
+وَادِي|wādī|Valley|🏔|nature|3
+بُرْكَان|burkān|Volcano|🌋|nature|3
+قَوْس قُزَح|qaws quzaḥ|Rainbow|🌈|nature|2
+
+# ── School (مدرسة) ────────────────────────────────────────────────────────
+مَدْرَسَة|madrasa|School|🏫|school|1
+كِتَاب|kitāb|Book|📚|school|1
+قَلَم|qalam|Pen|✏️|school|1
+مُعَلِّم|muʿallim|Teacher (m)|👨‍🏫|school|2
+مُعَلِّمَة|muʿallima|Teacher (f)|👩‍🏫|school|2
+تِلْمِيذ|tilmīdh|Student (m)|👦|school|2
+تِلْمِيذَة|tilmīdha|Student (f)|👧|school|2
+فَصْل|faṣl|Classroom|🏫|school|2
+سَبُّورَة|sabbūra|Blackboard|📋|school|3
+حَقِيبَة|ḥaqība|Bag|🎒|school|2
+مِسْطَرَة|misṭara|Ruler|📏|school|2
+مِقَصّ|miqaṣṣ|Scissors|✂️|school|2
+وَرَقَة|waraqa|Paper|📄|school|2
+قِرَاءَة|qirāʾa|Reading|📖|school|2
+كِتَابَة|kitāba|Writing|✍️|school|2
+حِسَاب|ḥisāb|Maths|🔢|school|2
+رَسْم|rasm|Drawing/Art|🎨|school|2
+مَكْتَبَة|maktaba|Library|📚|school|3
+اِمْتِحَان|imtiḥān|Exam|📝|school|3
+دَرَجَة|daraja|Grade/Mark|⭐|school|3
+
+# ── Transport (مواصلات) ───────────────────────────────────────────────────
+سَيَّارَة|sayyāra|Car|🚗|transport|1
+حَافِلَة|ḥāfila|Bus|🚌|transport|1
+قِطَار|qiṭār|Train|🚂|transport|2
+طَائِرَة|ṭāʾira|Aeroplane|✈️|transport|2
+سَفِينَة|safīna|Ship|🚢|transport|2
+دَرَّاجَة|darrāja|Bicycle|🚲|transport|2
+مَوْتُوسَيْكِل|mawṭusaykil|Motorbike|🏍|transport|3
+تَاكْسِي|tāksī|Taxi|🚕|transport|1
+مَطَار|maṭār|Airport|🛫|transport|2
+مَحَطَّة|maḥaṭṭa|Station|🚉|transport|2
+طَرِيق|ṭarīq|Road|🛣|transport|2
+جِسْر|jisr|Bridge|🌉|transport|3
+
+# ── Days & Time (أيام ووقت) ───────────────────────────────────────────────
+يَوْم|yawm|Day|📅|time|1
+لَيْل|layl|Night|🌙|time|1
+صَبَاح|ṣabāḥ|Morning|🌅|time|1
+مَسَاء|masāʾ|Evening|🌆|time|1
+الإِثْنَيْن|al-ithnayn|Monday|📅|time|2
+الثُّلَاثَاء|al-thulāthāʾ|Tuesday|📅|time|2
+الأَرْبِعَاء|al-arbiʿāʾ|Wednesday|📅|time|2
+الخَمِيس|al-khamīs|Thursday|📅|time|2
+الجُمُعَة|al-jumuʿa|Friday|🕌|time|2
+السَّبْت|al-sabt|Saturday|📅|time|2
+الأَحَد|al-aḥad|Sunday|📅|time|2
+أَسْبُوع|usbūʿ|Week|📅|time|2
+شَهْر|shahr|Month|📅|time|2
+سَنَة|sana|Year|🗓|time|2
+سَاعَة|sāʿa|Hour/Clock|⏰|time|2
+دَقِيقَة|daqīqa|Minute|⏱|time|3
+الآن|al-ān|Now|⚡|time|2
+اليَوْم|al-yawm|Today|📆|time|1
+غَداً|ghadan|Tomorrow|⏭|time|2
+أَمْس|ams|Yesterday|⏮|time|2
+
+# ── Daily Duas (أدعية) ────────────────────────────────────────────────────
+بِسْمِ الله|Bismillāh|In the name of Allah|🤲|duas|1
+الحَمْدُ لله|Alḥamdulillāh|Praise be to Allah|🙏|duas|1
+سُبْحَانَ الله|Subḥānallāh|Glory be to Allah|✨|duas|1
+الله أَكْبَر|Allāhu Akbar|Allah is the Greatest|⭐|duas|1
+مَاشَاءَ الله|Māshāʾallāh|What Allah has willed|💫|duas|1
+إِن شَاءَ الله|In shāʾallāh|If Allah wills|🌙|duas|1
+أَسْتَغْفِرُ الله|Astaghfirullāh|I seek Allah's forgiveness|🌿|duas|2
+جَزَاكَ الله خَيْراً|Jazākallāhu khayran|May Allah reward you|💚|duas|2
+تَوَكَّلْتُ عَلَى الله|Tawakkaltu ʿalallāh|I trust in Allah|🕊|duas|3
+لَا حَوْلَ وَلَا قُوَّة|Lā ḥawla wa lā quwwa|No power except with Allah|💪|duas|3
+صَلَّى الله عَلَيْهِ|Ṣallallāhu ʿalayhi|Peace be upon him|🌹|duas|2
+رَبَّنَا آتِنَا|Rabbanā ātinā|Our Lord, grant us|🤲|duas|3
+أَعُوذُ بِالله|Aʿūdhu billāh|I seek refuge in Allah|🛡|duas|2
+يَرْحَمُكَ الله|Yarḥamukallāh|May Allah have mercy on you|🌟|duas|3
+بَارَكَ الله فِيك|Bāraka Allāhu fīk|May Allah bless you|🌺|duas|2
+
+# ── Phrases (عبارات) ──────────────────────────────────────────────────────
+السَّلَامُ عَلَيْكُم|As-salāmu ʿalaykum|Peace be upon you|👋|phrases|1
+وَعَلَيْكُمُ السَّلَام|Wa ʿalaykumu s-salām|And peace upon you|🤝|phrases|1
+شُكْراً|Shukran|Thank you|😊|phrases|1
+مِنْ فَضْلِك|Min faḍlik|Please|🙏|phrases|1
+آسِف|Āsif|Sorry|😔|phrases|1
+نَعَم|Naʿam|Yes|✅|phrases|1
+لَا|Lā|No|❌|phrases|1
+مَرْحَباً|Marḥaban|Hello / Welcome|🌟|phrases|1
+مَعَ السَّلَامَة|Maʿa s-salāma|Goodbye|👋|phrases|1
+أُحِبُّك|Uḥibbuk|I love you|❤️|phrases|1
+كَيْفَ حَالُك؟|Kayfa ḥāluk?|How are you?|😄|phrases|2
+أَنَا بِخَيْر|Anā bikhayr|I am fine|😊|phrases|2
+مَا اسْمُك؟|Mā ismuk?|What is your name?|🙋|phrases|2
+اسْمِي|Ismī|My name is|🏷|phrases|2
+كَمْ عُمْرُك؟|Kam ʿumruk?|How old are you?|🎂|phrases|2
+أَيْنَ تَسْكُن؟|Ayna taskun?|Where do you live?|🏠|phrases|2
+لَا أَفْهَم|Lā afham|I don't understand|🤔|phrases|2
+مُمْكِن تُعِيد؟|Mumkin tuʿīd?|Can you repeat?|🔁|phrases|3
+صَبَاح الخَيْر|Ṣabāḥ al-khayr|Good morning|🌅|phrases|1
+مَسَاء الخَيْر|Masāʾ al-khayr|Good evening|🌆|phrases|1
+تَصَبَّح عَلَى خَيْر|Taṣabbaḥ ʿalā khayr|Good night|🌙|phrases|2
+أُرِيد|Urīd|I want|🙋|phrases|2
+أَنَا جَائِع|Anā jāʾiʿ|I am hungry|🍽|phrases|2
+أَنَا عَطْشَان|Anā ʿaṭshān|I am thirsty|💧|phrases|2
+يَلَّا|Yallā|Let's go / Come on|🏃|phrases|1
+
+# ── Shia Islam (الإسلام الشيعي) ───────────────────────────────────────────
+النَّبِيّ مُحَمَّد ﷺ|An-Nabī Muḥammad|Prophet Muhammad ﷺ|🌙|shia|1
+السَّيِّدَة فَاطِمَة الزَّهْرَاء|As-Sayyida Fāṭima az-Zahrāʾ|Lady Fatima al-Zahra|🌹|shia|1
+الإِمَام عَلِيّ بن أَبِي طَالِب|Al-Imām ʿAlī ibn Abī Ṭālib|Imam Ali (1st Imam)|⭐|shia|1
+الإِمَام الحَسَن المُجْتَبَى|Al-Imām al-Ḥasan al-Mujtabā|Imam Al-Hasan (2nd Imam)|💚|shia|2
+الإِمَام الحُسَيْن سَيِّد الشُّهَدَاء|Al-Imām al-Ḥusayn|Imam Al-Husayn (3rd Imam)|❤️|shia|1
+الإِمَام عَلِيّ زَيْن العَابِدِين|Al-Imām as-Sajjād|Imam Al-Sajjad (4th Imam)|🤲|shia|2
+الإِمَام مُحَمَّد البَاقِر|Al-Imām al-Bāqir|Imam Al-Baqir (5th Imam)|📖|shia|2
+الإِمَام جَعْفَر الصَّادِق|Al-Imām aṣ-Ṣādiq|Imam Al-Sadiq (6th Imam)|✨|shia|2
+الإِمَام مُوسَى الكَاظِم|Al-Imām al-Kāẓim|Imam Al-Kadhim (7th Imam)|🌿|shia|2
+الإِمَام عَلِيّ الرِّضَا|Al-Imām ar-Riḍā|Imam Al-Ridha (8th Imam)|🕊|shia|2
+الإِمَام مُحَمَّد الجَوَاد|Al-Imām al-Jawād|Imam Al-Jawad (9th Imam)|💫|shia|3
+الإِمَام عَلِيّ الهَادِي|Al-Imām al-Hādī|Imam Al-Hadi (10th Imam)|⭐|shia|3
+الإِمَام الحَسَن العَسْكَرِي|Al-Imām al-ʿAskarī|Imam Al-Askari (11th Imam)|🌟|shia|3
+الإِمَام المَهْدِيّ عَجَّلَ الله فَرَجَه|Al-Imām al-Mahdī|Imam Al-Mahdi (12th Imam)|🌙|shia|2
+التَّوْحِيد|At-Tawḥīd|Oneness of Allah|☝️|shia|2
+العَدْل|Al-ʿAdl|Divine Justice|⚖️|shia|2
+النُّبُوَّة|An-Nubuwwa|Prophethood|📖|shia|2
+الإِمَامَة|Al-Imāma|Imamate|⭐|shia|2
+المَعَاد|Al-Maʿād|Day of Resurrection|🌅|shia|2
+يَوْم عَاشُورَاء|Yawm ʿĀshūrāʾ|Day of Ashura (10 Muharram)|🖤|shia|2
+عِيد الغَدِير|ʿĪd al-Ghadīr|Eid al-Ghadir (18 Dhul Hijja)|🎉|shia|2
+لَيْلَة القَدْر|Laylat al-Qadr|Night of Power|🌙|shia|2
+شَهْر رَمَضَان|Shahr Ramaḍān|Month of Ramadan|🌙|shia|1
+عِيد الفِطْر|ʿĪd al-Fiṭr|Eid al-Fitr|🎊|shia|1
+عِيد الأَضْحَى|ʿĪd al-Aḍḥā|Eid al-Adha|🐑|shia|1
+الحَجّ|Al-Ḥajj|Pilgrimage (Hajj)|🕋|shia|2
+الكَعْبَة|Al-Kaʿba|The Kaaba|🕋|shia|1
+المَسْجِد|Al-Masjid|Mosque|🕌|shia|1
+الصَّلَاة|Aṣ-Ṣalāh|Prayer|🤲|shia|1
+الصَّوْم|Aṣ-Ṣawm|Fasting|🌙|shia|2
+الزَّكَاة|Az-Zakāh|Almsgiving (Zakat)|💚|shia|2
+الخُمُس|Al-Khums|Khums (one fifth)|💰|shia|3
+التَّوَلِّي|At-Tawallī|Love of the Ahlul Bayt|❤️|shia|3
+التَّبَرِّي|At-Tabarrī|Disavowal of enemies|🛡|shia|3
+زِيَارَة|Ziyāra|Pilgrimage visit|🕊|shia|2
+أَهْل البَيْت|Ahl al-Bayt|People of the House|🌹|shia|2
+يَا أَبَا عَبْدِ الله|Yā Abā ʿAbdillāh|O Aba Abdillah|🕊|shia|3
+اللَّهُمَّ عَجِّل لِوَلِيِّك|Allāhumma ʿajjil li-waliyyik|O Allah hasten his reappearance|🌟|shia|3
