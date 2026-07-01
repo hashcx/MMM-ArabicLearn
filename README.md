@@ -147,6 +147,7 @@ Absolute paths also work. The built-in `content.txt` is a good starting point to
     // ── Word card colors ────────────────────────────────────────────────
     wordColors:        false,  // colorize each word card with a gradient
     wordColorsOpacity: 70,     // gradient transparency: 0 = solid, 100 = fully transparent
+    wordBorder:        true,   // show border on word cards
 
     // ── Alphabet reference strip ────────────────────────────────────────
     // Shows all 28 Arabic letters above the word cards
@@ -161,6 +162,7 @@ Absolute paths also work. The built-in `content.txt` is a good starting point to
     alphabetForms:         false,     // show all 3 forms per card (initial/medial/final)
     alphabetColors:        false,     // colorize each letter card with a gradient
     alphabetColorsOpacity: 70,        // gradient transparency: 0 = solid, 100 = fully transparent
+    alphabetBorder:        true,      // show border on alphabet cards
 
     // ── Text sizes ──────────────────────────────────────────────────────
     emojiSize:    "1.8em",   // any valid CSS value (em, px, vw…)
@@ -220,10 +222,12 @@ Each card shows the isolated form (large) plus all 3 connected forms:
 | Option | Effect |
 |---|---|
 | `alphabetColors: true` | Each letter card gets a diagonal two-color gradient from the palette |
-| `alphabetColorsOpacity: 0–100` | Controls gradient transparency — `0` = solid, `100` = fully transparent. Default `70` |
+| `alphabetColorsOpacity: 0–100` | Gradient transparency — `0` = solid, `100` = fully transparent. Default `70` |
 | `alphabetRandom: true` | Colors are randomized on each rotation; otherwise each letter always gets the same color |
+| `alphabetBorder: false` | Hide the border on alphabet cards |
 | `wordColors: true` | Each word card gets a diagonal two-color gradient |
-| `wordColorsOpacity: 0–100` | Controls gradient transparency — `0` = solid, `100` = fully transparent. Default `70` |
+| `wordColorsOpacity: 0–100` | Gradient transparency — `0` = solid, `100` = fully transparent. Default `70` |
+| `wordBorder: false` | Hide the border on word cards |
 
 ---
 

@@ -30,12 +30,14 @@ Module.register("MMM-ArabicLearn", {
     alphabetRandom:       false,    // randomize letter order each rotation
     alphabetPerRow:       null,     // max letters per row (null = wrap freely)
     alphabetForms:        false,    // show all 3 forms (initial ـبـ, medial ـب, final بـ) per card
-    alphabetColors:       false,    // colorize each alphabet card with a modern color
+    alphabetColors:        false,    // colorize each alphabet card with a modern color
     alphabetColorsOpacity: 70,      // gradient transparency: 0 = solid, 100 = fully transparent
+    alphabetBorder:        true,    // show border on alphabet cards
 
     // ── Word card colors ──────────────────────────────────────────────────
     wordColors:           false,    // colorize each word card with a modern color
     wordColorsOpacity:    70,       // gradient transparency: 0 = solid, 100 = fully transparent
+    wordBorder:           true,     // show border on word cards
 
     // ── Text sizes ────────────────────────────────────────────────────────
     emojiSize:    "1.8em",    // emoji
@@ -272,6 +274,8 @@ Module.register("MMM-ArabicLearn", {
         card.style.setProperty("--al-alpha-accent", colorA);
       }
 
+      if (!this.config.alphabetBorder) card.style.border = "none";
+
       if (this.config.alphabetForms) {
         // Show isolated form large, then 3 forms below
         card.classList.add("al-alpha-card-forms");
@@ -310,6 +314,8 @@ Module.register("MMM-ArabicLearn", {
       card.style.borderColor = this._hexToRgba(colorA, 0.5);
       card.style.setProperty("--al-word-accent", colorA);
     }
+
+    if (!this.config.wordBorder) card.style.border = "none";
 
     if (this.config.showEmoji) {
       const emoji = document.createElement("div");
